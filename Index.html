@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parameshwari | BCA Portfolio</title>
+
+  <!-- PyScript Support -->
+  <link rel="stylesheet" href="https://pyscript.net/latest/pyscript.css" />
+  <script defer src="https://pyscript.net/latest/pyscript.js"></script>
+
+  <!-- Internal CSS for Blue & White Theme -->
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background-color: #cce7ff;
+    }
+
+    .container {
+      background-color: white;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 30px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      border-radius: 10px;
+    }
+
+    h1 {
+      color: #007acc;
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: #005f8a;
+      margin-top: 0;
+    }
+
+    .section {
+      margin-bottom: 30px;
+    }
+
+    button {
+      background-color: #007acc;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      margin-top: 10px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    #output {
+      margin-top: 10px;
+      font-weight: bold;
+      color: green;
+    }
+
+    ul {
+      line-height: 1.6;
+    }
+
+    strong {
+      color: #333;
+    }
+
+    button + button {
+      margin-left: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>👋 Hello, I'm Parameshwari</h1>
+    <h2>🎓 BCA Student at 🏫 Sri Mahalakshmi Women's College, Arcot</h2>
+
+    <div class="section">
+      <h3>🔹 About Me 💬</h3>
+      <p>💻 I am passionate about <strong>programming</strong>, 🌐 <strong>web development</strong>, and 📚 <strong>learning new technologies</strong>. I’m currently exploring 🐍 <strong>Python</strong>, 🔤 <strong>HTML</strong>, 🎨 <strong>CSS</strong>, and ⚙️ <strong>JavaScript</strong> to build creative web applications.</p>
+    </div>
+
+    <div class="section">
+      <h3>🔹 My Education 🎓</h3>
+      <ul>
+        <li>📘 <strong>Bachelor of Computer Applications (BCA)</strong></li>
+        <li>🏫 Sri Mahalakshmi Women's College, Arcot</li>
+        <li>📍 Tamil Nadu, India 🇮🇳</li>
+        <li>📅 Year: 2025 – Present</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h3>🔹 My Hobbies 🎯</h3>
+      <ul>
+        <li>🍳 <strong>Cooking</strong> – it brings me joy and comfort.</li>
+        <li>📷 <strong>Photography</strong> – expressing emotions through the lens.</li>
+        <li>🎨 <strong>Drawing</strong> – where imagination comes to life.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h3>🔹 My Skills 🧠</h3>
+      <ul>
+        <li>💻 <strong>HTML</strong> – Structuring web pages</li>
+        <li>🎨 <strong>CSS</strong> – Designing and styling layouts</li>
+        <li>⚙️ <strong>JavaScript</strong> – Adding interactivity</li>
+        <li>🐍 <strong>Python</strong> – Logic and backend scripting</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h3>🔹 Projects 💼</h3>
+      <ul>
+        <li>🧑‍💻 Personal Portfolio Website</li>
+        <li>🗃️ Student Management System (Python)</li>
+        <li>🧮 Basic Calculator (HTML, CSS, JS)</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h3>🔹 Say Hello with JavaScript & Python 🤖</h3>
+      <button onclick="jsGreet()">👋 Say Hello (JavaScript)</button>
+      <button py-click="pyGreet">🐍 Say Hello (Python)</button>
+      <div id="output"></div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script>
+    function jsGreet() {
+      document.getElementById("output").innerText = "Hello from JavaScript 👋!";
+    }
+  </script>
+
+  <!-- Python via PyScript -->
+  <py-script>
+def pyGreet():
+    from js import document
+    document.getElementById("output").innerText = "Hello from Python 🐍!"
+  </py-script>
+
+</body>
+</html>
